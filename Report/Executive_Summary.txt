@@ -1,0 +1,97 @@
+Ferns & Petals Sales Analysis Dashboard
+Executive Summary
+Project Overview
+
+The Ferns & Petals Sales Analysis Dashboard is an interactive business analytics solution developed using Microsoft Excel to analyze sales performance, customer purchasing behavior, product trends, delivery efficiency, and revenue generation. The project transforms raw sales data into meaningful insights through visualizations, KPI tracking, and dynamic reporting, enabling data-driven business decision-making.
+
+The dashboard was designed to provide management with a clear understanding of sales trends across different occasions, products, cities, and time periods while identifying opportunities to improve profitability and operational efficiency.
+
+Business Problem
+
+Ferns & Petals required a comprehensive analysis of its sales data to understand customer behavior, revenue performance, product demand, and operational effectiveness. The primary objective was to answer key business questions related to revenue generation, customer spending patterns, product performance, delivery timelines, and seasonal demand trends.
+
+Objectives
+
+The project aimed to:
+
+Analyze overall sales performance and revenue generation.
+Measure customer spending behavior.
+Identify high-performing occasions and product categories.
+Track monthly sales trends.
+Evaluate delivery performance.
+Identify top-selling products.
+Analyze geographic distribution of customer orders.
+Support business decision-making through actionable insights.
+Tools and Techniques Used
+Microsoft Excel
+Pivot Tables
+Pivot Charts
+Slicers
+KPI Cards
+Data Visualization
+Dashboard Design
+Business Reporting
+Key Performance Indicators (KPIs)
+KPI	Value
+Total Orders	1,000
+Total Revenue	₹35,20,984
+Average Delivery Time	5.53 Days
+Average Customer Spending	₹3,520.98
+Dashboard Components
+
+The dashboard includes the following analytical views:
+
+Revenue by Occasion
+Revenue by Product Category
+Revenue by Order Time
+Monthly Revenue Trends
+Top 5 Products by Revenue
+Top 10 Cities by Orders
+Interactive Filters for Occasion, Order Date, and Delivery Date
+KPI Summary Section
+Key Findings
+Revenue Performance
+
+The business generated a total revenue of ₹35,20,984 from 1,000 customer orders. The results indicate strong demand for gifting products across multiple occasions throughout the year.
+
+Occasion-Based Analysis
+
+Occasion-wise analysis revealed that celebrations such as Anniversary, Raksha Bandhan, and Valentine's Day contributed significantly to overall revenue. These occasions represent important opportunities for targeted marketing and promotional campaigns.
+
+Product Category Analysis
+
+Among the available product categories, Soft Toys emerged as one of the strongest contributors to revenue. The analysis indicates that customers show a strong preference for emotional and personalized gifting products.
+
+Monthly Sales Trends
+
+Revenue trends varied across different months, reflecting seasonal purchasing behavior. Certain months demonstrated higher sales volumes due to festival seasons and major gifting occasions.
+
+Product Performance
+
+The Top 5 products generated a significant share of total revenue. Identifying these products enables better inventory planning, focused marketing efforts, and product portfolio optimization.
+
+Geographic Insights
+
+The dashboard highlights the Top 10 cities based on order volume. These locations represent key markets for the business and provide opportunities for targeted customer acquisition and regional expansion strategies.
+
+Customer Spending Behavior
+
+The average customer spending was ₹3,520.98 per order, indicating healthy purchasing behavior and customer engagement within the gifting segment.
+
+Delivery Performance
+
+The average order-to-delivery time was 5.53 days. Monitoring delivery performance helps evaluate operational efficiency and identify areas for logistics improvement.
+
+Business Recommendations
+
+Based on the analysis, the following recommendations are proposed:
+
+Increase marketing activities during high-performing occasions.
+Focus inventory planning on top-selling products and categories.
+Strengthen customer engagement campaigns during peak seasons.
+Improve delivery efficiency to enhance customer satisfaction.
+Expand marketing efforts in high-performing cities.
+Use historical sales trends for demand forecasting and inventory management.
+Conclusion
+
+The Ferns & Petals Sales Analysis Dashboard successfully converts sales data into actionable business insights through interactive reporting and visualization. By leveraging Microsoft Excel's analytical capabilities, the dashboard provides valuable information on revenue performance, customer behavior, product trends, and operational efficiency. The project demonstrates practical application of data analytics, dashboard development, KPI reporting, and business intelligence techniques to support strategic business decision-making.
